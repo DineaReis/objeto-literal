@@ -1,0 +1,37 @@
+# Objeto Literal em JavaScript
+
+## Descrição
+
+Este projeto demonstra o uso de objetos literais em JavaScript, incluindo propriedades, métodos, desestruturação e o operador spread.
+
+## Funcionalidades
+
+* Criação de um objeto `aluno`.
+* Armazenamento de nome e notas.
+* Cálculo da média das notas.
+* Uso de desestruturação para acessar propriedades.
+* Uso do operador spread para adicionar uma nova nota ao array.
+
+## Tecnologias Utilizadas
+
+* HTML5
+* JavaScript
+
+## Como Executar
+
+1. Clone ou baixe o projeto.
+2. Abra o arquivo `index.html` em um navegador.
+3. Abra o console do navegador (F12) para visualizar os resultados.
+
+## Estrutura do Projeto
+
+```text
+projeto/
+│
+├── index.html
+└── script.js
+```
+
+## Autor
+
+Dinea Reis
